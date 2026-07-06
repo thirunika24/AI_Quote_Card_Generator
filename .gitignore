@@ -1,0 +1,25 @@
+# Python bytecode and caches
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+
+# Environment variables and local secrets
+.env
+
+# Generated project outputs
+outputs/*
+!outputs/.gitkeep
+generated_images/*
+!generated_images/.gitkeep
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code local settings
+.vscode/settings.json
+
+# Operating system files
+.DS_Store
+Thumbs.db

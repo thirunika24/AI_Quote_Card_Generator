@@ -1,0 +1,4 @@
+gradio==6.19.0
+huggingface-hub==1.21.0
+Pillow==12.2.0
+python-dotenv==1.2.2

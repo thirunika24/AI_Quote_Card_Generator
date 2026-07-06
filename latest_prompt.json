@@ -1,0 +1,10 @@
+{
+    "quote": "Only the truth of who you are,\nif realized.....\nWill set you free.",
+    "author": "Thiru",
+    "positive_prompt": "a breathtaking natural landscape with organic textures, cinematic composition, dramatic depth, film still quality, peaceful atmosphere, calm visual rhythm, gentle lighting, square composition, balanced center framing, designed as a clean background suitable for quote card typography, masterpiece, ultra detailed, high quality, professional lighting, sharp focus",
+    "negative_prompt": "low quality, blurry, watermark, logo, text, cropped, deformed, bad anatomy, extra limbs, oversaturated",
+    "theme": "Nature",
+    "style": "Cinematic",
+    "mood": "Peaceful",
+    "aspect_ratio": "1:1"
+}
